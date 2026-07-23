@@ -28,7 +28,7 @@ export default function Hero() {
                   <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary opacity-75"></span>
                   <span className="relative inline-flex rounded-full h-2 w-2 bg-primary"></span>
                 </span>
-                Admissions Open for 2024-25
+                Admissions Open for 2026-2027
               </div>
               
               <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold font-heading text-slate-900 leading-[1.1] mb-6">
@@ -41,7 +41,7 @@ export default function Hero() {
               
               <div className="flex flex-wrap items-center gap-3 mb-8">
                 <button suppressHydrationWarning onClick={() => window.dispatchEvent(new Event('open-counselling-popup'))} className="bg-secondary text-white px-6 py-3 rounded-xl text-sm font-bold shadow-lg shadow-teal-100 hover:bg-secondary/90 transition-all hover:-translate-y-0.5">
-                  Book Free Counselling
+                  Book Counselling
                 </button>
                 <Link href="#courses" className="border border-slate-200 text-slate-700 px-6 py-3 rounded-xl text-sm font-bold bg-slate-50 hover:bg-slate-100 transition-all">
                   Explore Courses

@@ -25,7 +25,7 @@ const testimonials = [
     location: 'Punjab, India',
     course: 'MBBS in Bangladesh',
     image: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=1287&auto=format&fit=crop',
-    review: 'Choosing Bangladesh was a big decision, but MedEduConsult made it seem effortless. Their pre-departure briefing and post-arrival assistance were incredibly helpful for me and my parents.'
+    review: 'Choosing Bangladesh was a big decision, but PadhoGlobal made it seem effortless. Their pre-departure briefing and post-arrival assistance were incredibly helpful for me and my parents.'
   }
 ];
 

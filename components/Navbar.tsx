@@ -34,9 +34,9 @@ export default function Navbar() {
           {/* Logo */}
           <Link href="#home" className="flex items-center gap-2">
             <div className="w-10 h-10 bg-primary rounded-lg flex items-center justify-center text-white font-bold text-xl">
-              M
+              P
             </div>
-            <span className="font-heading font-bold text-xl text-navy">MedEdu<span className="text-primary">Consult</span></span>
+            <span className="font-heading font-bold text-xl text-navy">Padho<span className="text-primary">Global</span></span>
           </Link>
 
           {/* Desktop Nav */}
@@ -51,7 +51,7 @@ export default function Navbar() {
               className="hidden lg:flex items-center gap-2 bg-primary text-white px-5 py-2.5 rounded-full font-medium hover:bg-primary/90 transition-colors shadow-sm"
             >
               <PhoneCall className="w-4 h-4" />
-              <span>Book Free Counselling</span>
+              <span>Book Counselling</span>
             </button>
           </nav>
 
@@ -90,7 +90,7 @@ export default function Navbar() {
                 className="flex items-center justify-center gap-2 bg-primary text-white px-5 py-3 rounded-lg font-medium w-full"
               >
                 <PhoneCall className="w-4 h-4" />
-                <span>Book Free Counselling</span>
+                <span>Book Counselling</span>
               </button>
             </nav>
           </motion.div>

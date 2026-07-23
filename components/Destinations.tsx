@@ -17,13 +17,13 @@ const destinations = [
   {
     country: 'Bangladesh',
     description: 'Quality medical education, cost-effective tuition, and a curriculum highly familiar to Indian medical standards.',
-    image: 'https://images.unsplash.com/photo-1548013146-72479768bada?q=80&w=2076&auto=format&fit=crop',
+    image: 'https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/5.%E0%A6%9C%E0%A6%BE%E0%A6%A4%E0%A7%80%E0%A6%AF%E0%A6%BC_%E0%A6%B8%E0%A7%8D%E0%A6%AE%E0%A7%83%E0%A6%A4%E0%A6%BF%E0%A6%B8%E0%A7%8C%E0%A6%A7.jpg/1280px-5.%E0%A6%9C%E0%A6%BE%E0%A6%A4%E0%A7%80%E0%A6%AF%E0%A6%BC_%E0%A6%B8%E0%A7%8D%E0%A6%AE%E0%A7%83%E0%A6%A4%E0%A6%BF%E0%A6%B8%E0%A7%8C%E0%A6%A7.jpg',
     highlight: 'High FMGE Passing Rate'
   },
   {
     country: 'Russia',
     description: 'Globally recognized universities offering modern infrastructure and excellent English-medium medical programs.',
-    image: 'https://images.unsplash.com/photo-1596895111956-bf1cf0599ce5?q=80&w=2070&auto=format&fit=crop',
+    image: 'https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Saint_Basil%27s_Cathedral_in_Moscow.jpg/1280px-Saint_Basil%27s_Cathedral_in_Moscow.jpg',
     highlight: 'Advanced Infrastructure'
   }
 ];

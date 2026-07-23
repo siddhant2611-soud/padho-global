@@ -10,9 +10,9 @@ export default function Footer() {
           <div className="lg:col-span-1">
             <Link href="#home" className="flex items-center gap-2 mb-6">
               <div className="w-10 h-10 bg-primary rounded-lg flex items-center justify-center text-white font-bold text-xl">
-                M
+                P
               </div>
-              <span className="font-heading font-bold text-xl text-white">MedEdu<span className="text-primary">Consult</span></span>
+              <span className="font-heading font-bold text-xl text-white">Padho<span className="text-primary">Global</span></span>
             </Link>
             <p className="text-sm text-slate-400 mb-6 leading-relaxed">
               Your Trusted Partner for Medical Admissions in India & Abroad. We provide transparent, ethical, and complete admission guidance.
@@ -73,7 +73,7 @@ export default function Footer() {
         </div>
         
         <div className="pt-8 border-t border-white/10 flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-slate-500">
-          <p>&copy; {new Date().getFullYear()} MedEduConsult. All rights reserved.</p>
+          <p>&copy; {new Date().getFullYear()} PadhoGlobal. All rights reserved.</p>
           <div className="flex gap-6">
             <Link href="#" className="hover:text-white transition-colors">Privacy Policy</Link>
             <Link href="#" className="hover:text-white transition-colors">Terms of Service</Link>

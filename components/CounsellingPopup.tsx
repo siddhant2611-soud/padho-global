@@ -37,7 +37,7 @@ export default function CounsellingPopup() {
     const neet = formData.get("neet");
 
     const message = `*New Counselling Request*\n\n*Name:* ${name}\n*Phone:* ${phone}\n*NEET Status:* ${neet}`;
-    const whatsappUrl = `https://wa.me/919996644006?text=${encodeURIComponent(message)}`;
+    const whatsappUrl = `https://wa.me/919810977611?text=${encodeURIComponent(message)}`;
     window.open(whatsappUrl, '_blank');
     
     setIsOpen(false);
@@ -68,7 +68,7 @@ export default function CounsellingPopup() {
               >
                 <X className="w-5 h-5" />
               </button>
-              <h3 className="text-2xl font-bold font-heading mb-2">Book Free Counselling</h3>
+              <h3 className="text-2xl font-bold font-heading mb-2">Book Counselling</h3>
               <p className="text-blue-100 text-sm">Talk to our experts and find the best medical university for you.</p>
             </div>
             

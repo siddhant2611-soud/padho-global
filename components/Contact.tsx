@@ -14,7 +14,7 @@ export default function Contact() {
     const message = formData.get("message");
 
     const text = `*New Contact Form Submission*\n\n*Name:* ${name}\n*Phone:* ${phone}\n*Email:* ${email || 'N/A'}\n*Country:* ${country || 'N/A'}\n*Course:* ${course || 'N/A'}\n*Message:* ${message || 'N/A'}`;
-    const whatsappUrl = `https://wa.me/919996644006?text=${encodeURIComponent(text)}`;
+    const whatsappUrl = `https://wa.me/919810977611?text=${encodeURIComponent(text)}`;
     window.open(whatsappUrl, '_blank');
   };
 
@@ -62,14 +62,14 @@ export default function Contact() {
                   </div>
                   <div>
                     <h4 className="font-bold text-sm text-slate-900 mb-1 font-poppins">Email</h4>
-                    <p className="text-xs text-slate-600">admissions@mededuconsult.com<br />info@mededuconsult.com</p>
+                    <p className="text-xs text-slate-600">director@padhoglobal.com</p>
                   </div>
                 </div>
               </div>
             </div>
             
             <div className="bg-slate-50 p-6 sm:p-8 rounded-[24px] border border-slate-100 shadow-sm h-full flex flex-col justify-center">
-              <h3 className="text-xl font-bold font-poppins text-slate-900 mb-6">Book Free Counselling</h3>
+              <h3 className="text-xl font-bold font-poppins text-slate-900 mb-6">Book Counselling</h3>
               <form className="space-y-4" onSubmit={handleSubmit}>
                 <div className="grid sm:grid-cols-2 gap-4">
                   <div className="space-y-1.5">

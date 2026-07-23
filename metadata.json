@@ -1,6 +1,6 @@
 {
-  "name": "",
-  "description": "",
+  "name": "PadhoGlobal",
+  "description": "Medical admission consulting and guidance for studying abroad.",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }
