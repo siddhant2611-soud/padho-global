@@ -4,7 +4,7 @@ import { useEffect, useState, useRef } from 'react';
 import { useInView } from 'motion/react';
 
 const stats = [
-  { value: 1000, suffix: '+', label: 'Students Guided' },
+  { value: 1200, suffix: '+', label: 'Students Guided' },
   { value: 100, suffix: '+', label: 'Medical Institutions' },
   { value: 4, suffix: '', label: 'Countries' },
   { value: 95, suffix: '%', label: 'Student Satisfaction' },

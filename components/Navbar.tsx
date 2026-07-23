@@ -2,6 +2,7 @@
 
 import { useState, useEffect } from 'react';
 import Link from 'next/link';
+import Image from 'next/image';
 import { Menu, X, PhoneCall } from 'lucide-react';
 import { motion, AnimatePresence } from 'motion/react';
 
@@ -23,7 +24,6 @@ export default function Navbar() {
     { name: 'Study Abroad', href: '#destinations' },
     { name: 'Admission Process', href: '#process' },
     { name: 'Why Choose Us', href: '#why-us' },
-    { name: 'FAQs', href: '#faq' },
     { name: 'Contact', href: '#contact' },
   ];
 
@@ -33,10 +33,15 @@ export default function Navbar() {
         <div className="flex justify-between items-center">
           {/* Logo */}
           <Link href="#home" className="flex items-center gap-2">
-            <div className="w-10 h-10 bg-primary rounded-lg flex items-center justify-center text-white font-bold text-xl">
-              P
+            <div className="relative w-32 h-16 flex items-center justify-center">
+              <Image 
+                src="/images/logo.png" 
+                alt="Padho Global Logo" 
+                fill 
+                className="object-contain invert"
+                priority
+              />
             </div>
-            <span className="font-heading font-bold text-xl text-navy">Padho<span className="text-primary">Global</span></span>
           </Link>
 
           {/* Desktop Nav */}
@@ -48,7 +53,7 @@ export default function Navbar() {
             ))}
             <button suppressHydrationWarning 
               onClick={() => window.dispatchEvent(new Event('open-counselling-popup'))}
-              className="hidden lg:flex items-center gap-2 bg-primary text-white px-5 py-2.5 rounded-full font-medium hover:bg-primary/90 transition-colors shadow-sm"
+              className="hidden lg:flex items-center gap-2 bg-primary text-white px-4 py-2 text-sm rounded-full font-medium hover:bg-primary/90 transition-colors shadow-sm"
             >
               <PhoneCall className="w-4 h-4" />
               <span>Book Counselling</span>
@@ -87,7 +92,7 @@ export default function Navbar() {
                   setIsOpen(false);
                   window.dispatchEvent(new Event('open-counselling-popup'));
                 }}
-                className="flex items-center justify-center gap-2 bg-primary text-white px-5 py-3 rounded-lg font-medium w-full"
+                className="flex items-center justify-center gap-2 bg-primary text-white px-4 py-2.5 text-sm rounded-lg font-medium w-full"
               >
                 <PhoneCall className="w-4 h-4" />
                 <span>Book Counselling</span>

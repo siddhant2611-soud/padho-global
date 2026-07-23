@@ -68,7 +68,7 @@ export default function Hero() {
           <div className="lg:col-span-5 relative hidden lg:block bg-white rounded-[24px] overflow-hidden shadow-sm border border-slate-100 p-2 h-[500px] lg:h-auto min-h-[400px]">
             <div className="relative h-full w-full rounded-[16px] overflow-hidden">
               <Image
-                src="https://images.unsplash.com/photo-1581056771107-24ca5f033842?q=80&w=2070&auto=format&fit=crop"
+                src="/images/doctors_patient.jpg"
                 alt="Medical Students"
                 fill
                 className="object-cover"
@@ -81,7 +81,7 @@ export default function Hero() {
                   <GraduationCap className="w-6 h-6" />
                 </div>
                 <div>
-                  <p className="font-bold text-slate-900">1000+ Students</p>
+                  <p className="font-bold text-slate-900">1200+ Students</p>
                   <p className="text-xs font-medium text-slate-500 uppercase tracking-widest">Successfully placed</p>
                 </div>
               </div>

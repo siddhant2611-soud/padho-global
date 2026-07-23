@@ -1,10 +1,12 @@
 @import "tailwindcss";
 
 @theme {
-  --color-primary: #0B5ED7;
-  --color-secondary: #009688;
-  --color-accent: #10B981;
-  --color-navy: #0B192C;
+  --color-primary: #0F766E;
+  --color-secondary: #14B8A6;
+  --color-accent: #2DD4BF;
+  --color-navy: #0F172A;
+  --color-slate-50: #F0FDFA;
+  --color-slate-100: #CCFBF1;
 
   --font-heading: var(--font-poppins), sans-serif;
   --font-body: var(--font-inter), sans-serif;

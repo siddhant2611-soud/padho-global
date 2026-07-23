@@ -59,7 +59,7 @@ export default function About() {
               </div>
               
               <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 bg-white p-6 rounded-2xl shadow-xl border border-slate-100 text-center w-40 sm:w-48">
-                <div className="text-3xl sm:text-4xl font-bold text-primary font-poppins mb-1">15+</div>
+                <div className="text-3xl sm:text-4xl font-bold text-primary font-poppins mb-1">22+</div>
                 <div className="text-xs sm:text-sm font-medium text-slate-600 uppercase tracking-tight">Years Trusted</div>
               </div>
             </div>

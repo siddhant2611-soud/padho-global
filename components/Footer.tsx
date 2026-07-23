@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import Image from 'next/image';
 import { Facebook, Twitter, Instagram, Linkedin, ArrowRight } from 'lucide-react';
 
 export default function Footer() {
@@ -9,10 +10,14 @@ export default function Footer() {
           
           <div className="lg:col-span-1">
             <Link href="#home" className="flex items-center gap-2 mb-6">
-              <div className="w-10 h-10 bg-primary rounded-lg flex items-center justify-center text-white font-bold text-xl">
-                P
+              <div className="relative w-32 h-16 flex items-center justify-center">
+                <Image 
+                  src="/images/logo.png" 
+                  alt="Padho Global Logo" 
+                  fill 
+                  className="object-contain"
+                />
               </div>
-              <span className="font-heading font-bold text-xl text-white">Padho<span className="text-primary">Global</span></span>
             </Link>
             <p className="text-sm text-slate-400 mb-6 leading-relaxed">
               Your Trusted Partner for Medical Admissions in India & Abroad. We provide transparent, ethical, and complete admission guidance.
@@ -36,7 +41,7 @@ export default function Footer() {
           <div>
             <h4 className="text-white font-heading font-bold mb-6">Quick Links</h4>
             <ul className="space-y-3">
-              {['Home', 'About Us', 'Admission Process', 'Why Choose Us', 'FAQs'].map((link) => (
+              {['Home', 'About Us', 'Admission Process', 'Why Choose Us'].map((link) => (
                 <li key={link}>
                   <Link href={`#${link.toLowerCase().replace(/\s+/g, '-')}`} className="text-sm hover:text-white transition-colors flex items-center gap-2 group">
                     <ArrowRight className="w-3 h-3 text-primary group-hover:translate-x-1 transition-transform" /> {link}

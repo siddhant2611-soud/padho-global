@@ -22,7 +22,7 @@ export const metadata: Metadata = {
 export default function RootLayout({children}: {children: React.ReactNode}) {
   return (
     <html lang="en" className={`${poppins.variable} ${inter.variable} scroll-smooth`}>
-      <body className="font-body text-slate-700 bg-slate-50">{children}</body>
+      <body className="font-body text-slate-700 bg-slate-50" suppressHydrationWarning>{children}</body>
     </html>
   );
 }
