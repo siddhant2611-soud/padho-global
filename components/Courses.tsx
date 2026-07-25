@@ -47,12 +47,6 @@ const courses = [
     icon: <UserPlus className="w-8 h-8" />
   },
   {
-    title: 'Nursing',
-    fullTitle: 'Professional Healthcare Education',
-    description: 'Various UG and PG courses in Nursing.',
-    icon: <FileHeart className="w-8 h-8" />
-  },
-  {
     title: 'Medical PG Courses',
     fullTitle: 'Postgraduate Programs',
     description: 'All postgraduate medical courses after MBBS including MD, MS, Diploma, DNB and Super Speciality guidance.',

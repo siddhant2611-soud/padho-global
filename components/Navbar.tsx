@@ -28,26 +28,27 @@ export default function Navbar() {
   ];
 
   return (
-    <header className={`sticky top-0 w-full z-50 h-16 min-h-[64px] bg-white border-b border-slate-200 transition-all duration-300 flex items-center`}>
+    <header className={`sticky top-0 w-full z-50 h-16 min-h-[64px] bg-slate-900 border-b border-slate-800 transition-all duration-300 flex items-center`}>
       <div className="w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center">
           {/* Logo */}
-          <Link href="#home" className="flex items-center gap-2">
-            <div className="relative w-32 h-16 flex items-center justify-center">
+          <Link href="#home" className="flex items-center gap-3">
+            <div className="relative w-16 h-16 flex items-center justify-center shrink-0">
               <Image 
-                src="/images/logo.png" 
+                src="/images/logo.png?v=2" 
                 alt="Padho Global Logo" 
                 fill 
-                className="object-contain invert"
+                className="object-contain"
                 priority
               />
             </div>
+            <span className="font-heading font-bold text-lg sm:text-xl tracking-tight text-white">PADHO GLOBAL</span>
           </Link>
 
           {/* Desktop Nav */}
           <nav className="hidden xl:flex items-center gap-6">
             {links.map((link) => (
-              <Link key={link.name} href={link.href} className="text-sm font-medium text-slate-600 hover:text-primary transition-colors">
+              <Link key={link.name} href={link.href} className="text-sm font-medium text-slate-300 hover:text-white transition-colors">
                 {link.name}
               </Link>
             ))}
@@ -61,7 +62,7 @@ export default function Navbar() {
           </nav>
 
           {/* Mobile Menu Button */}
-          <button suppressHydrationWarning className="xl:hidden p-2 text-slate-600" onClick={() => setIsOpen(!isOpen)} aria-label="Toggle menu">
+          <button suppressHydrationWarning className="xl:hidden p-2 text-slate-300" onClick={() => setIsOpen(!isOpen)} aria-label="Toggle menu">
             {isOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
           </button>
         </div>
@@ -74,14 +75,14 @@ export default function Navbar() {
             initial={{ opacity: 0, height: 0 }}
             animate={{ opacity: 1, height: 'auto' }}
             exit={{ opacity: 0, height: 0 }}
-            className="xl:hidden bg-white border-t"
+            className="xl:hidden absolute top-[64px] left-0 w-full bg-slate-900 border-t border-slate-800 shadow-xl"
           >
             <nav className="flex flex-col px-4 py-4 gap-4">
               {links.map((link) => (
                 <Link
                   key={link.name}
                   href={link.href}
-                  className="text-base font-medium text-slate-600 hover:text-primary block"
+                  className="text-base font-medium text-slate-300 hover:text-white block"
                   onClick={() => setIsOpen(false)}
                 >
                   {link.name}

@@ -11,7 +11,7 @@ const destinations = [
   {
     country: 'Nepal',
     description: 'Affordable medical education with English-medium programs and recognized universities, close to home.',
-    image: 'https://images.unsplash.com/photo-1544735716-392fe2489ffa?q=80&w=2071&auto=format&fit=crop',
+    image: 'https://upload.wikimedia.org/wikipedia/commons/6/6c/Changu_Narayan_%E2%80%93_Main_Temple_-_07.jpg',
     highlight: 'No Visa Required'
   },
   {

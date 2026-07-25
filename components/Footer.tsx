@@ -12,7 +12,7 @@ export default function Footer() {
             <Link href="#home" className="flex items-center gap-2 mb-6">
               <div className="relative w-32 h-16 flex items-center justify-center">
                 <Image 
-                  src="/images/logo.png" 
+                  src="/images/logo.png?v=2" 
                   alt="Padho Global Logo" 
                   fill 
                   className="object-contain"
