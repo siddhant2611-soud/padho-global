@@ -68,7 +68,7 @@ export default function Hero() {
           <div className="lg:col-span-5 relative hidden lg:block bg-white rounded-[24px] overflow-hidden shadow-sm border border-slate-100 p-2 h-[500px] lg:h-auto min-h-[400px]">
             <div className="relative h-full w-full rounded-[16px] overflow-hidden">
               <Image
-                src="/images/doctor_patient_exam.jpg"
+                src="/images/portrait-female-pediatrician-work.jpg"
                 alt="Doctor examining patient"
                 fill
                 className="object-cover"
